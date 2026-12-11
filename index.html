@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>مُلوك سَبَأ | منصة التواصل والمجالس الصوتية والمراسلة المشفرة</title>
+  <title>مُلوك سَبَأ | الموقع التعريفي الرسمي ودليل الأقسام والشارات</title>
   <link rel="icon" type="image/jpeg" href="logo.jpg" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -45,490 +45,383 @@
     .font-royal {
       font-family: 'Amiri', serif;
     }
-    .sabaean-grid {
-      background-image:
-        linear-gradient(to right, rgba(212, 175, 55, 0.04) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(212, 175, 55, 0.04) 1px, transparent 1px);
-      background-size: 48px 48px;
-    }
     .gold-text {
       background: linear-gradient(135deg, #F5E1A4 0%, #D4AF37 55%, #AA821C 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
-    .hud-card {
+    .sec-card {
       background: linear-gradient(180deg, rgba(17, 26, 46, 0.92) 0%, rgba(11, 17, 32, 0.96) 100%);
       border: 1px solid rgba(212, 175, 55, 0.22);
-      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      transition: transform 0.25s ease, border-color 0.25s ease;
     }
-    .hud-card:hover {
-      transform: translateY(-6px);
+    .sec-card:hover {
+      transform: translateY(-4px);
       border-color: rgba(212, 175, 55, 0.55);
-      box-shadow: 0 18px 36px -12px rgba(0, 0, 0, 0.7), 0 0 24px rgba(212, 175, 55, 0.16);
+    }
+    section[id] {
+      scroll-margin-top: 120px;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
     }
   </style>
 </head>
-<body class="sabaean-grid selection:bg-gold-500 selection:text-royal-950">
+<body class="selection:bg-gold-500 selection:text-royal-950">
 
-  <!-- الشريط العلوي -->
-  <header class="sticky top-0 z-40 backdrop-blur-lg bg-royal-950/85 border-b border-gold-500/20">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-3">
-        <img src="logo.jpg" alt="شعار ملوك سبأ" class="w-11 h-11 rounded-xl border border-gold-500/50 object-cover" />
+  <!-- الشريط العلوي الثابت مع شريط الأقسام الـ 25 -->
+  <header class="sticky top-0 z-40 backdrop-blur-lg bg-royal-950/90 border-b border-gold-500/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#sec-definition" class="flex items-center gap-3">
+        <img src="logo.jpg" alt="شعار ملوك سبأ" class="w-10 h-10 rounded-xl border border-gold-500/50 object-cover" />
         <div>
-          <span class="font-royal text-2xl font-bold gold-text block leading-none">مُلوك سَبَأ</span>
-          <span class="text-[11px] text-slate-400">منصة التواصل والمجالس والمراسلة المشفرة</span>
+          <span class="font-royal text-xl font-bold gold-text leading-none block">مُلوك سَبَأ</span>
+          <span class="text-[11px] text-slate-400">الموقع التعريفي الشامل</span>
         </div>
       </a>
+      <span class="text-xs sm:text-sm text-gold-300 font-bold">المؤسس: أ. العز عبدالسلام السبئي</span>
+    </div>
 
-      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-300">
-        <a href="#overview" class="hover:text-gold-400 transition">النظرة العامة</a>
-        <a href="#features" class="hover:text-gold-400 transition">المميزات والخواص</a>
-        <a href="#badges" class="hover:text-gold-400 transition">الشارات الرسمية</a>
-        <a href="#governance" class="hover:text-gold-400 transition">الحوكمة والمجالس</a>
-        <a href="#architecture" class="hover:text-gold-400 transition">الهندسة والأمان</a>
-      </nav>
-
-      <a href="#badges" class="px-5 py-2.5 rounded-xl bg-gradient-to-l from-gold-400 to-gold-600 text-royal-950 font-extrabold text-sm hover:brightness-110 transition">
-        استكشف الشارات
-      </a>
+    <!-- شريط تنقل سريع يضم جميع الأقسام الـ 25 -->
+    <div class="border-t border-gold-500/10 bg-royal-900/90">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center gap-2 overflow-x-auto no-scrollbar text-xs font-bold">
+        <a href="#sec-goals" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">1. الأهداف</a>
+        <a href="#sec-definition" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">2. التعريف</a>
+        <a href="#sec-badges" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">3. الشارات</a>
+        <a href="#sec-admin" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">4. الإدارة</a>
+        <a href="#sec-audio-rooms" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">5. المجالس الصوتية</a>
+        <a href="#sec-posts" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">6. المنشورات</a>
+        <a href="#sec-comments" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">7. التعليقات</a>
+        <a href="#sec-reactions" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">8. الإعجابات والتفاعل</a>
+        <a href="#sec-post-tools" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">9. أدوات المنشور</a>
+        <a href="#sec-audio-live" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">10. البث الصوتي</a>
+        <a href="#sec-video-live" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">11. البث الفيديو</a>
+        <a href="#sec-stories" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">12. القصص</a>
+        <a href="#sec-reels" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">13. الريلزات</a>
+        <a href="#sec-categories" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">14. الفئات</a>
+        <a href="#sec-pages" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">15. الصفحات</a>
+        <a href="#sec-groups" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">16. المجموعات</a>
+        <a href="#sec-profile" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">17. الملف الشخصي</a>
+        <a href="#sec-ai" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">18. المساعد الذكي</a>
+        <a href="#sec-chats" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">19. الدردشات</a>
+        <a href="#sec-statuses" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">20. الحالات</a>
+        <a href="#sec-channels" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">21. القنوات</a>
+        <a href="#sec-private-groups" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">22. المجموعات الخاصة</a>
+        <a href="#sec-private-rooms" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">23. المجالس الخاصة</a>
+        <a href="#sec-more-about" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">24. المزيد عنا</a>
+        <a href="#sec-faq" class="px-3 py-1.5 rounded-lg bg-royal-800 hover:bg-gold-500 hover:text-royal-950 text-slate-200 whitespace-nowrap transition">25. أسئلة شائعة</a>
+      </div>
     </div>
   </header>
 
-  <!-- القسم التعريفي الرئيسي -->
-  <section id="overview" class="pt-16 pb-20 lg:pt-24 lg:pb-28 relative">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-12 gap-12 items-center">
-        <div class="lg:col-span-7 space-y-6 text-center lg:text-right">
-          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-royal-800 border border-gold-500/30 text-gold-300 text-xs sm:text-sm font-bold">
-            <span class="w-2 h-2 rounded-full bg-gold-400"></span>
-            المؤسس: أ. العز عبدالسلام السبئي • تجربة عربية موحدة بطابع سبئي مستقبلي
-          </div>
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
 
-          <h1 class="font-royal text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
-            تطبيق <span class="gold-text">مُلوك سَبَأ</span><br />
-            <span class="text-2xl sm:text-3xl lg:text-4xl font-cairo font-extrabold text-slate-100 mt-2 block">
-              شبكة اجتماعية، مراسلة مشفرة طرفياً، ومجالس صوتية وبث مباشر
-            </span>
-          </h1>
-
-          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
-            منصة متكاملة مصممة للمجتمعات والأفراد الناطقين باللغة العربية تجمع بين الشبكة الاجتماعية والمراسلة الفورية المشفرة طرفياً (E2EE) والمجالس الصوتية التفاعلية مع المشاهدة الجماعية، والبث المباشر المرئي والصوتي، والمشرف والمساعد الذكي بالذكاء الاصطناعي.
-          </p>
-
-          <div class="flex flex-wrap justify-center lg:justify-start gap-3 pt-1">
-            <span class="px-3.5 py-1.5 rounded-lg bg-royal-800/90 border border-gold-500/20 text-xs text-gold-300 font-semibold">تشفير طرفي E2EE</span>
-            <span class="px-3.5 py-1.5 rounded-lg bg-royal-800/90 border border-gold-500/20 text-xs text-gold-300 font-semibold">مجالس صوتية + Watch Party</span>
-            <span class="px-3.5 py-1.5 rounded-lg bg-royal-800/90 border border-gold-500/20 text-xs text-gold-300 font-semibold">بث مباشر HD</span>
-            <span class="px-3.5 py-1.5 rounded-lg bg-royal-800/90 border border-gold-500/20 text-xs text-gold-300 font-semibold">ذكاء اصطناعي مدمج</span>
-            <span class="px-3.5 py-1.5 rounded-lg bg-royal-800/90 border border-gold-500/20 text-xs text-gold-300 font-semibold">تطبيق ويب تقدمي PWA</span>
-          </div>
-
-          <div class="flex flex-wrap justify-center lg:justify-start gap-4 pt-3">
-            <a href="#features" class="px-6 py-3.5 rounded-xl bg-gradient-to-l from-gold-400 via-gold-500 to-gold-600 text-royal-950 font-extrabold text-sm sm:text-base hover:brightness-110 transition">
-              استعراض المميزات والخواص
-            </a>
-            <a href="#badges" class="px-6 py-3.5 rounded-xl bg-royal-800 border border-gold-500/40 text-gold-300 font-bold text-sm sm:text-base hover:bg-royal-700 transition">
-              دليل الشارات الرسمية (6 شارات)
-            </a>
-          </div>
-        </div>
-
-        <div class="lg:col-span-5 flex justify-center">
-          <div class="hud-card rounded-3xl p-6 max-w-sm w-full text-center">
-            <img src="logo.jpg" alt="شعار تطبيق ملوك سبأ" class="w-64 h-64 mx-auto rounded-2xl border border-gold-500/30 object-cover shadow-2xl" />
-            <h2 class="font-royal text-2xl font-bold gold-text mt-4">مُلوك سَبَأ</h2>
-            <p class="text-xs text-slate-400 mt-1">تصميم عربي أصيل • دعم كامل للاتجاه من اليمين إلى اليسار (RTL)</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- المميزات والخواص الكاملة -->
-  <section id="features" class="py-20 bg-royal-900/60 border-y border-gold-500/15">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
-        <span class="text-gold-400 text-xs sm:text-sm font-bold">إمكانات متكاملة في منصة واحدة</span>
-        <h2 class="font-royal text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
-          المميزات والخواص الرئيسية في <span class="gold-text">مُلوك سَبَأ</span>
-        </h2>
-        <p class="text-slate-300 text-sm sm:text-base">
-          كل ما يحتاجه المجتمع العربي للتواصل، الحوار الصوتي، نشر المحتوى، وإدارة المجموعات والقنوات بأمان وسرعة.
-        </p>
-      </div>
-
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
-        <!-- 1. الشبكة الاجتماعية -->
-        <div class="hud-card rounded-2xl p-6 space-y-3">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-bold px-3 py-1 rounded-full bg-gold-500/15 text-gold-300 border border-gold-500/30">الشبكة الاجتماعية</span>
-            <span class="text-xs text-slate-400">12 تبويباً</span>
-          </div>
-          <h3 class="text-xl font-extrabold text-white">الساحة العامة، القصص، والريلز</h3>
-          <p class="text-sm text-slate-300 leading-relaxed">
-            نظام متابعة بحت يدعم الحسابات الخاصة مع طلبات المتابعة وقائمة المقربين، مع منشورات بتصاميم مخصصة، ألبومات وسائط، استطلاعات رأي، إعادة نشر واقتباس، تعليقات متداخلة، قصص 24 ساعة مع هايلايت، ريلز عمودية بفلاتر، صفحات، مجموعات اجتماعية، فعاليات، واستكشاف.
-          </p>
-        </div>
-
-        <!-- 2. المراسلة المشفرة -->
-        <div class="hud-card rounded-2xl p-6 space-y-3">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-bold px-3 py-1 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30">المراسلة والخصوصية</span>
-            <span class="text-xs text-slate-400">E2EE</span>
-          </div>
-          <h3 class="text-xl font-extrabold text-white">محادثات، مجموعات بمواضيع، وقنوات</h3>
-          <p class="text-sm text-slate-300 leading-relaxed">
-            محادثات فردية بضوابط خصوصية، ساحة عامة، ملاحظات شخصية محفوظة، مجموعات بمواضيع فرعية (Topics)، وقنوات بث مع عداد مشاهدات؛ تشمل الرد، التفاعلات، التمييز بنجمة، التثبيت، الأرشفة، الرسائل ذاتية الاختفاء، مؤشرات الكتابة والتسجيل، وإيصالات القراءة لحظياً.
-          </p>
-        </div>
-
-        <!-- 3. المجالس الصوتية والمشاهدة الجماعية -->
-        <div class="hud-card rounded-2xl p-6 space-y-3">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-bold px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">المجالس التفاعلية</span>
-            <span class="text-xs text-slate-400">Audio + Watch Party</span>
-          </div>
-          <h3 class="text-xl font-extrabold text-white">مجالس صوتية ومشاهدة جماعية</h3>
-          <p class="text-sm text-slate-300 leading-relaxed">
-            غرف صوتية بأدوار المضيف والمضيف المشارك والمتحدث والمستمع مع رفع اليد، الكتم، الطرد والحظر، قواعد الغرفة وإقرارها، خلفية مسرح مخصصة، دردشة وتفاعلات داخل المجلس، ومشاهدة جماعية متزامنة لمقاطع YouTube أو الروابط المباشرة.
-          </p>
-        </div>
-
-        <!-- 4. البث المباشر والمكالمات الصوتية -->
-        <div class="hud-card rounded-2xl p-6 space-y-3">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-bold px-3 py-1 rounded-full bg-red-500/15 text-red-300 border border-red-500/30">البث والاتصال</span>
-            <span class="text-xs text-slate-400">HD + WebRTC</span>
-          </div>
-          <h3 class="text-xl font-extrabold text-white">بث مباشر HD ومكالمات صوتية</h3>
-          <p class="text-sm text-slate-300 leading-relaxed">
-            بث مباشر مرئي أو صوتي مع تعليقات لحظية وعداد مشاهدين، بالإضافة إلى مكالمات صوتية فردية عبر WebRTC مع نظام نقل صوتي احتياطي عبر WebSocket لضمان استقرار الاتصال في مختلف الشبكات.
-          </p>
-        </div>
-
-        <!-- 5. الذكاء الاصطناعي والحوكمة -->
-        <div class="hud-card rounded-2xl p-6 space-y-3">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-bold px-3 py-1 rounded-full bg-purple-500/15 text-purple-300 border border-purple-500/30">الذكاء والحوكمة</span>
-            <span class="text-xs text-slate-400">AI + تذاكر</span>
-          </div>
-          <h3 class="text-xl font-extrabold text-white">مشرف ومساعد ذكي ومركز حوكمة</h3>
-          <p class="text-sm text-slate-300 leading-relaxed">
-            مشرف ذكي يفحص طلبات التسجيل، يرحب بالأعضاء، يراجع المحتوى ويرد تلقائياً أو عند المناداة، مع محادثة مباشرة مع المساعد الذكي، تلخيص النصوص، الترجمة الفورية، اقتراح الردود، تذاكر المقترحات والشكاوى مع التصويت، وبحث سريع (Ctrl/Cmd + K).
-          </p>
-        </div>
-
-        <!-- 6. الأمان وتجربة الاستخدام -->
-        <div class="hud-card rounded-2xl p-6 space-y-3">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-bold px-3 py-1 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30">الأمان والتجربة</span>
-            <span class="text-xs text-slate-400">PIN + ثيمات</span>
-          </div>
-          <h3 class="text-xl font-extrabold text-white">حماية الأجهزة وتخصيص الواجهة</h3>
-          <p class="text-sm text-slate-300 leading-relaxed">
-            التعرف على الأجهزة الموثوقة، قفل التطبيق برمز PIN محلي، بصمة الجهاز، إكمال الملف الشخصي بعد القبول، جولة تعريفية للمستخدم الجديد، دعم الثيم الداكن والفاتح، روابط عميقة للمنشورات والغرف والملفات، وتثبيت كتطبيق ويب تقدمي (PWA).
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- دليل الشارات الست الرسمية -->
-  <section id="badges" class="py-20">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
-        <span class="text-gold-400 text-xs sm:text-sm font-bold">الهوية والتوثيق في مُلوك سَبَأ</span>
-        <h2 class="font-royal text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
-          التعريف بالشارات الست الرسمية
-        </h2>
-        <p class="text-slate-300 text-sm sm:text-base">
-          كل شارة تعبّر عن دور محدد ومكانة واضحة داخل المنصة. اضغط على أي شارة لعرض تفاصيلها الكاملة.
-        </p>
-      </div>
-
-      <!-- أزرار التصفية -->
-      <div class="flex flex-wrap justify-center gap-2.5 mb-12">
-        <button onclick="filterBadges('all')" data-filter="all" class="filter-btn px-5 py-2 rounded-xl text-sm font-bold bg-gold-500 text-royal-950 transition">
-          الكل (6)
-        </button>
-        <button onclick="filterBadges('leadership')" data-filter="leadership" class="filter-btn px-5 py-2 rounded-xl text-sm font-bold bg-royal-800 text-slate-300 border border-gold-500/20 hover:border-gold-500/50 transition">
-          المؤسس والمجالس
-        </button>
-        <button onclick="filterBadges('community')" data-filter="community" class="filter-btn px-5 py-2 rounded-xl text-sm font-bold bg-royal-800 text-slate-300 border border-gold-500/20 hover:border-gold-500/50 transition">
-          التوثيق والاشتراك
-        </button>
-        <button onclick="filterBadges('ai')" data-filter="ai" class="filter-btn px-5 py-2 rounded-xl text-sm font-bold bg-royal-800 text-slate-300 border border-gold-500/20 hover:border-gold-500/50 transition">
-          الذكاء الاصطناعي
-        </button>
-      </div>
-
-      <div id="badges-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
-    </div>
-  </section>
-
-  <!-- نظام الحوكمة وانتخاب مجلس الإدارة ومجلس الإشراف -->
-  <section id="governance" class="py-20 bg-royal-900/60 border-y border-gold-500/15">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="hud-card rounded-3xl p-8 sm:p-12">
-        <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
-          <span class="inline-block px-4 py-1 rounded-full bg-gold-500/15 text-gold-300 text-xs font-bold border border-gold-500/30">
-            الحوكمة والتمثيل المجتمعي
+    <!-- 2. التعريف -->
+    <section id="sec-definition" class="sec-card rounded-3xl p-6 sm:p-10">
+      <div class="grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8 space-y-4">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-gold-500/15 text-gold-300 text-xs font-bold border border-gold-500/30">
+            02 • التعريف بالتطبيق
           </span>
-          <h2 class="font-royal text-3xl sm:text-4xl font-bold text-white">
-            مجلس الإدارة ومجلس الإشراف
-          </h2>
+          <h1 class="font-royal text-3xl sm:text-5xl font-bold leading-tight">
+            تطبيق <span class="gold-text">مُلوك سَبَأ</span>
+          </h1>
           <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
-            <strong class="text-gold-400">مجلس الإشراف ومجلس الإدارة مجلسان يتم انتخابهما من المستخدمين من قِبل المؤسس</strong>، ليعملا كركيزتين أساسيتين في التنظيم الإداري والمتابعة والإشراف داخل تطبيق مُلوك سَبَأ.
+            منصة عربية متكاملة تجمع بين الشبكة الاجتماعية والمراسلة الفورية المشفرة طرفياً (E2EE) والمجالس الصوتية التفاعلية مع المشاهدة الجماعية، والبث المباشر المرئي والصوتي، والمشرف والمساعد الذكي، بهوية بصرية عربية بطابع سبئي مستقبلي واتجاه من اليمين إلى اليسار (RTL).
           </p>
         </div>
+        <div class="lg:col-span-4 flex justify-center">
+          <img src="logo.jpg" alt="شعار ملوك سبأ" class="w-48 h-48 rounded-2xl border border-gold-500/40 object-cover shadow-xl" />
+        </div>
+      </div>
+    </section>
 
-        <div class="grid md:grid-cols-2 gap-7 max-w-5xl mx-auto">
-          <div class="bg-royal-950/90 border border-red-500/40 rounded-2xl p-6 space-y-3">
-            <div class="flex items-center gap-4">
-              <img src="badge-red.png" alt="الشارة الحمراء - مجلس الإدارة" class="w-14 h-14 object-contain" />
-              <div>
-                <span class="text-xs font-bold text-red-400">الشارة الحمراء</span>
-                <h3 class="text-xl font-extrabold text-white">مجلس الإدارة</h3>
-              </div>
-            </div>
-            <p class="text-sm text-slate-300 leading-relaxed">
-              مجلس إداري وتنظيمي يُنتخب أعضاؤه من بين مستخدمي التطبيق من قِبل المؤسس، ويتولى المساهمة في إدارة شؤون المنصة، تنظيم المبادرات، ودعم استقرار وتطوير العمل المجتمعي.
-            </p>
+    <!-- 1. الأهداف -->
+    <section id="sec-goals" class="sec-card rounded-3xl p-6 sm:p-8 space-y-4">
+      <span class="text-xs font-bold text-gold-400">01 • الأهداف</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">أهداف منصة مُلوك سَبَأ</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 text-sm text-slate-300">
+        <div class="bg-royal-950/80 p-4 rounded-2xl border border-white/5">توفير بيئة تواصل عربية موحدة تجمع المحتوى الاجتماعي والمراسلة الآمنة في مكان واحد.</div>
+        <div class="bg-royal-950/80 p-4 rounded-2xl border border-white/5">تعزيز الخصوصية وحماية البيانات عبر التشفير الطرفي (E2EE) وأدوات الأمان المتقدمة.</div>
+        <div class="bg-royal-950/80 p-4 rounded-2xl border border-white/5">بناء مجالس وحوارات صوتية ومرئية منظمة يشارك فيها المجتمع بفاعلية ورقّي.</div>
+      </div>
+    </section>
+
+    <!-- 3. الشارات -->
+    <section id="sec-badges" class="sec-card rounded-3xl p-6 sm:p-8 space-y-6">
+      <div class="space-y-2">
+        <span class="text-xs font-bold text-gold-400">03 • الشارات</span>
+        <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">الشارات الست الرسمية في مُلوك سَبَأ</h2>
+        <p class="text-sm text-slate-300">كل شارة تعبّر عن دور محدد ومكانة واضحة داخل المنصة.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="bg-royal-950/90 p-5 rounded-2xl border border-amber-400/40 flex items-center gap-4">
+          <img src="badge-gold.png" alt="الشارة الذهبية" class="w-16 h-16 object-contain shrink-0" />
+          <div>
+            <h3 class="font-bold text-amber-300 text-base">الشارة الذهبية — للمؤسس</h3>
+            <p class="text-xs text-slate-300 mt-1 leading-relaxed">خاصة بمؤسس التطبيق أ. العز عبدالسلام السبئي وتمثل القيادة التأسيسية.</p>
           </div>
-
-          <div class="bg-royal-950/90 border border-emerald-500/40 rounded-2xl p-6 space-y-3">
-            <div class="flex items-center gap-4">
-              <img src="badge-green.png" alt="الشارة الخضراء - مجلس الإشراف" class="w-14 h-14 object-contain" />
-              <div>
-                <span class="text-xs font-bold text-emerald-400">الشارة الخضراء</span>
-                <h3 class="text-xl font-extrabold text-white">مجلس الإشراف والمشرفين</h3>
-              </div>
-            </div>
-            <p class="text-sm text-slate-300 leading-relaxed">
-              مجلس إشرافي ورقابي يُنتخب أعضاؤه من بين مستخدمي التطبيق من قِبل المؤسس، ويعمل مشرفوه على متابعة التفاعل، إدارة المجالس الصوتية، وضمان الالتزام بقواعد المنصة واحترام الأعضاء.
-            </p>
+        </div>
+        <div class="bg-royal-950/90 p-5 rounded-2xl border border-sky-500/40 flex items-center gap-4">
+          <img src="badge-blue.png" alt="الشارة الزرقاء" class="w-16 h-16 object-contain shrink-0" />
+          <div>
+            <h3 class="font-bold text-sky-300 text-base">الشارة الزرقاء — تم التحقق من الحساب</h3>
+            <p class="text-xs text-slate-300 mt-1 leading-relaxed">تؤكد موثوقية الحساب وأنه تم التحقق منه رسمياً.</p>
+          </div>
+        </div>
+        <div class="bg-royal-950/90 p-5 rounded-2xl border border-slate-300/40 flex items-center gap-4">
+          <img src="badge-white.png" alt="الشارة البيضاء" class="w-16 h-16 object-contain shrink-0" />
+          <div>
+            <h3 class="font-bold text-slate-200 text-base">الشارة البيضاء — اللي اشترك</h3>
+            <p class="text-xs text-slate-300 mt-1 leading-relaxed">خاصة بالأعضاء المشتركين في المنصة وتواجدهم المميز.</p>
+          </div>
+        </div>
+        <div class="bg-royal-950/90 p-5 rounded-2xl border border-emerald-500/40 flex items-center gap-4">
+          <img src="badge-green.png" alt="الشارة الخضراء" class="w-16 h-16 object-contain shrink-0" />
+          <div>
+            <h3 class="font-bold text-emerald-300 text-base">الشارة الخضراء — مشرفين ومجلس الإشراف</h3>
+            <p class="text-xs text-slate-300 mt-1 leading-relaxed">للمشرفين وأعضاء مجلس الإشراف المنتخبين من المستخدمين من قِبل المؤسس.</p>
+          </div>
+        </div>
+        <div class="bg-royal-950/90 p-5 rounded-2xl border border-red-500/40 flex items-center gap-4">
+          <img src="badge-red.png" alt="الشارة الحمراء" class="w-16 h-16 object-contain shrink-0" />
+          <div>
+            <h3 class="font-bold text-red-300 text-base">الشارة الحمراء — مجلس الإدارة</h3>
+            <p class="text-xs text-slate-300 mt-1 leading-relaxed">لأعضاء مجلس الإدارة المنتخبين من المستخدمين من قِبل المؤسس.</p>
+          </div>
+        </div>
+        <div class="bg-royal-950/90 p-5 rounded-2xl border border-purple-500/40 flex items-center gap-4">
+          <img src="badge-purple.png" alt="الشارة البنفسجية" class="w-16 h-16 object-contain shrink-0" />
+          <div>
+            <h3 class="font-bold text-purple-300 text-base">الشارة البنفسجية — الذكاء الاصطناعي</h3>
+            <p class="text-xs text-slate-300 mt-1 leading-relaxed">مخصصة لحسابات وأدوات الذكاء الاصطناعي المدمجة في التطبيق.</p>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- الهندسة والأمان -->
-  <section id="architecture" class="py-20">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
-        <span class="text-gold-400 text-xs sm:text-sm font-bold">بنية تقنية حديثة</span>
-        <h2 class="font-royal text-3xl sm:text-4xl font-bold text-white">
-          الهندسة التقنية وأمن البيانات
-        </h2>
-        <p class="text-slate-300 text-sm sm:text-base">
-          مبني بتقنيات ويب حديثة لتقديم تجربة سريعة ومستقرة ومشفرة.
-        </p>
+    <!-- 4. الإدارة -->
+    <section id="sec-admin" class="sec-card rounded-3xl p-6 sm:p-8 space-y-4">
+      <span class="text-xs font-bold text-gold-400">04 • الإدارة</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">الإدارة ومجلس الإدارة ومجلس الإشراف</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        <strong>مجلس الإشراف ومجلس الإدارة مجلسان يتم انتخابهما من المستخدمين من قِبل المؤسس</strong>. تتكامل الأدوار بين إدارة الأعضاء والصلاحيات، ومتابعة المجالس والمنشورات، وضبط الإعدادات والإحصائيات والنسخ الاحتياطي وتذاكر الحوكمة.
+      </p>
+    </section>
+
+    <!-- 5. المجالس الصوتية -->
+    <section id="sec-audio-rooms" class="sec-card rounded-3xl p-6 sm:p-8 space-y-3">
+      <span class="text-xs font-bold text-gold-400">05 • المجالس الصوتية</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">المجالس الصوتية التفاعلية والمشاهدة الجماعية</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        غرف صوتية بأدوار المضيف والمضيف المشارك والمتحدث والمستمع مع ميزة رفع اليد، الكتم، الطرد والحظر، قواعد الغرفة وإقرارها، خلفية مسرح مخصصة، دردشة وتفاعلات داخل المجلس، وميزة المشاهدة الجماعية (Watch Party) لمقاطع الفيديو والروابط المباشرة.
+      </p>
+    </section>
+
+    <!-- 6. المنشورات -->
+    <section id="sec-posts" class="sec-card rounded-3xl p-6 sm:p-8 space-y-3">
+      <span class="text-xs font-bold text-gold-400">06 • المنشورات</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">المنشورات والساحة العامة</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        نشر الأفكار والصور والوسائط المتعددة واستطلاعات الرأي في الساحة العامة أو عبر الصفحات والمجموعات، مع دعم الوسوم، إعادة النشر والاقتباس، الحفظ في المفضلة، والترويج والتثبيت.
+      </p>
+    </section>
+
+    <!-- 7. التعليقات -->
+    <section id="sec-comments" class="sec-card rounded-3xl p-6 sm:p-8 space-y-3">
+      <span class="text-xs font-bold text-gold-400">07 • التعليقات</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">التعليقات والنقاشات المتداخلة</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        مناقشة المنشورات عبر تعليقات متداخلة منظمة تتيح الرد والحوار المباشر وإبداء التفاعلات على التعليقات بسهولة.
+      </p>
+    </section>
+
+    <!-- 8. الإعجابات والتفاعل -->
+    <section id="sec-reactions" class="sec-card rounded-3xl p-6 sm:p-8 space-y-3">
+      <span class="text-xs font-bold text-gold-400">08 • الإعجابات والتفاعل</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">الإعجابات والتفاعلات الفورية</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        تفاعل سريع عبر الإعجاب والرموز التعبيرية على المنشورات والتعليقات والرسائل والمجالس الصوتية لإبراز التقدير والتفاعل المجتمعي.
+      </p>
+    </section>
+
+    <!-- 9. أدوات المنشور -->
+    <section id="sec-post-tools" class="sec-card rounded-3xl p-6 sm:p-8 space-y-3">
+      <span class="text-xs font-bold text-gold-400">09 • أدوات المنشور</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">أدوات إنشاء وتنسيق المنشور</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        محرر بطاقات تصميمية مخصصة (خطوط، خلفيات، إطارات، وأنماط سبئية)، ألبوم وسائط متعدد، استطلاعات رأي مدمجة، حفظ المسودات، إعادة النشر والاقتباس، وحفظ المنشورات في المفضلة.
+      </p>
+    </section>
+
+    <!-- 10. البث الصوتي -->
+    <section id="sec-audio-live" class="sec-card rounded-3xl p-6 sm:p-8 space-y-3">
+      <span class="text-xs font-bold text-gold-400">10 • البث الصوتي</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">البث الصوتي والمكالمات الصوتية</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        بث صوتي مباشر ومكالمات صوتية فردية بتقنية WebRTC مع دعم بديل صوتي فوري عبر الشبكة لضمان وضوح واستمرارية الصوت.
+      </p>
+    </section>
+
+    <!-- 11. البث الفيديو -->
+    <section id="sec-video-live" class="sec-card rounded-3xl p-6 sm:p-8 space-y-3">
+      <span class="text-xs font-bold text-gold-400">11 • البث الفيديو</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">البث المباشر المرئي (HD)</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        بث مباشر مرئي وصوتي عالي الوضوح مع تفاعل فوري عبر التعليقات المباشرة وعداد المشاهدين في الوقت الفعلي.
+      </p>
+    </section>
+
+    <!-- 12. القصص -->
+    <section id="sec-stories" class="sec-card rounded-3xl p-6 sm:p-8 space-y-3">
+      <span class="text-xs font-bold text-gold-400">12 • القصص</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">القصص (24 ساعة) والهايلايت</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        مشاركة قصص نصية أو وسائط لمدة 24 ساعة للجمهور أو للمقربين فقط، مع ملصقات واستطلاعات داخل القصة، قائمة المشاهدين، وإمكانية حفظ القصص المميزة في الهايلايت.
+      </p>
+    </section>
+
+    <!-- 13. الريلزات -->
+    <section id="sec-reels" class="sec-card rounded-3xl p-6 sm:p-8 space-y-3">
+      <span class="text-xs font-bold text-gold-400">13 • الريلزات</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">الريلزات (مقاطع الفيديو القصيرة)</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        تجربة عرض عمودية سريعة لمقاطع الفيديو القصيرة مع فلاتر بصرية وتفاعل مباشر عبر الإعجاب والتعليق.
+      </p>
+    </section>
+
+    <!-- 14. الفئات -->
+    <section id="sec-categories" class="sec-card rounded-3xl p-6 sm:p-8 space-y-3">
+      <span class="text-xs font-bold text-gold-400">14 • الفئات</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">الفئات والاهتمامات والاستكشاف</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        تنظيم المحتوى والاهتمامات والوسوم والموضوعات الأكثر تفاعلاً وتصفح المقترحات في قسم الاستكشاف للوصول السريع للمحتوى المناسب.
+      </p>
+    </section>
+
+    <!-- 15. الصفحات -->
+    <section id="sec-pages" class="sec-card rounded-3xl p-6 sm:p-8 space-y-3">
+      <span class="text-xs font-bold text-gold-400">15 • الصفحات</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">الصفحات العامة</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        صفحات مخصصة للمبادرات والمجالات والجهات والمحتوى العام مع متابعة الجمهور وإدارة الصفحات وتنظيم الفعاليات والمشاركات.
+      </p>
+    </section>
+
+    <!-- 16. المجموعات -->
+    <section id="sec-groups" class="sec-card rounded-3xl p-6 sm:p-8 space-y-3">
+      <span class="text-xs font-bold text-gold-400">16 • المجموعات</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">المجموعات الاجتماعية</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        مساحات مجتمعية تجمع الأعضاء حول اهتمامات أو مشاريع أو حوارات مشتركة مع إدارة الأعضاء والمشاركات والفعاليات.
+      </p>
+    </section>
+
+    <!-- 17. الملف الشخصي -->
+    <section id="sec-profile" class="sec-card rounded-3xl p-6 sm:p-8 space-y-3">
+      <span class="text-xs font-bold text-gold-400">17 • الملف الشخصي</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">الملف الشخصي والهوية الرقمية</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        عرض بيانات الحساب والشارة والنبذة والاهتمامات وقوائم المتابعة والمقربين والهايلايت، مع إعدادات الخصوصية والـ PIN وبصمة الجهاز والثيم.
+      </p>
+    </section>
+
+    <!-- 18. المساعد الذكي -->
+    <section id="sec-ai" class="sec-card rounded-3xl p-6 sm:p-8 space-y-3">
+      <span class="text-xs font-bold text-gold-400">18 • المساعد الذكي</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">المساعد والمشرف الذكي (الشارة البنفسجية)</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        محادثة مباشرة مع المساعد الذكي، مشرف ذكي يدعم الإشراف والترحيب والرد التلقائي أو عند المناداة، بالإضافة إلى تلخيص النصوص، الترجمة الفورية، واقتراح الردود الذكية.
+      </p>
+    </section>
+
+    <!-- 19. الدردشات -->
+    <section id="sec-chats" class="sec-card rounded-3xl p-6 sm:p-8 space-y-3">
+      <span class="text-xs font-bold text-gold-400">19 • الدردشات</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">الدردشات المشفرة طرفياً (E2EE)</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        محادثات فردية وجماعية مشفرة طرفياً، ساحة عامة، وملاحظات شخصية محفوظة، مع فلاتر تنظيم (الكل، غير مقروء، المهمة، الأرشيف، المجموعات، القنوات)، الرسائل المميزة بنجمة، التثبيت، الرسائل ذاتية الاختفاء، مؤشرات الكتابة والتسجيل، وإيصالات القراءة.
+      </p>
+    </section>
+
+    <!-- 20. الحالات -->
+    <section id="sec-statuses" class="sec-card rounded-3xl p-6 sm:p-8 space-y-3">
+      <span class="text-xs font-bold text-gold-400">20 • الحالات</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">الحالات اليومية</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        مشاركة الحالات النصية والمرئية والتفاعلية مع المتابعين والمقربين ومتابعة مشاهدات وتفاعل الأعضاء بسهولة.
+      </p>
+    </section>
+
+    <!-- 21. القنوات -->
+    <section id="sec-channels" class="sec-card rounded-3xl p-6 sm:p-8 space-y-3">
+      <span class="text-xs font-bold text-gold-400">21 • القنوات</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">القنوات الإخبارية والبث</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        قنوات مخصصة لنشر الأخبار والإعلانات والمحتوى المنظم للمشتركين والمتابعين مع عداد مشاهدات واضح.
+      </p>
+    </section>
+
+    <!-- 22. المجموعات الخاصة -->
+    <section id="sec-private-groups" class="sec-card rounded-3xl p-6 sm:p-8 space-y-3">
+      <span class="text-xs font-bold text-gold-400">22 • المجموعات الخاصة</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">المجموعات الخاصة والمواضيع (Topics)</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        مجموعات مشفرة وخاصة تدعم تقسيم النقاشات إلى مواضيع فرعية (Topics) وإدارة الأعضاء بخصوصية عالية.
+      </p>
+    </section>
+
+    <!-- 23. المجالس الخاصة -->
+    <section id="sec-private-rooms" class="sec-card rounded-3xl p-6 sm:p-8 space-y-3">
+      <span class="text-xs font-bold text-gold-400">23 • المجالس الخاصة</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">المجالس الخاصة</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        مجالس صوتية وحوارية مخصصة للنخبة أو الفرق أو الجلسات المغلقة بقواعد واضحة وإدارة منظمة للأدوار والدخول.
+      </p>
+    </section>
+
+    <!-- 24. المزيد عنا -->
+    <section id="sec-more-about" class="sec-card rounded-3xl p-6 sm:p-8 space-y-3">
+      <span class="text-xs font-bold text-gold-400">24 • المزيد عنا</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">المزيد عن مُلوك سَبَأ</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        منصة تأسست بقيادة <strong>أ. العز عبدالسلام السبئي</strong> لتقديم تجربة رقمية عربية متكاملة تجمع بين أصالة الهوية السبئية، سرعة التفاعل اللحظي عبر WebSockets، دعم التشفير الطرفي (E2EE)، الروابط العميقة، وتثبيت التطبيق كـ PWA.
+      </p>
+    </section>
+
+    <!-- 25. أسئلة شائعة -->
+    <section id="sec-faq" class="sec-card rounded-3xl p-6 sm:p-8 space-y-4">
+      <span class="text-xs font-bold text-gold-400">25 • أسئلة شائعة</span>
+      <h2 class="font-royal text-2xl sm:text-3xl font-bold text-white">الأسئلة الشائعة</h2>
+      <div class="space-y-3 text-sm">
+        <div class="bg-royal-950/90 p-4 rounded-2xl border border-white/10">
+          <h3 class="font-bold text-gold-300">كيف يتم اختيار أعضاء مجلس الإدارة ومجلس الإشراف؟</h3>
+          <p class="text-slate-300 mt-1">مجلس الإشراف ومجلس الإدارة مجلسان يتم انتخابهما من المستخدمين من قِبل المؤسس.</p>
+        </div>
+        <div class="bg-royal-950/90 p-4 rounded-2xl border border-white/10">
+          <h3 class="font-bold text-gold-300">ما معنى كل لون من ألوان الشارات الست؟</h3>
+          <p class="text-slate-300 mt-1">الذهبية للمؤسس، الزرقاء لمن تم التحقق من حسابه، البيضاء لمن اشترك، الخضراء للمشرفين ومجلس الإشراف، الحمراء لمجلس الإدارة، والبنفسجية للذكاء الاصطناعي.</p>
+        </div>
+        <div class="bg-royal-950/90 p-4 rounded-2xl border border-white/10">
+          <h3 class="font-bold text-gold-300">هل يدعم التطبيق الخصوصية والتشفير والمجالس التفاعلية؟</h3>
+          <p class="text-slate-300 mt-1">نعم، يجمع التطبيق بين التشفير الطرفي (E2EE) في المراسلة، المجالس الصوتية مع Watch Party، البث المباشر HD، وأدوات الذكاء الاصطناعي.</p>
+        </div>
       </div>
+    </section>
 
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="hud-card rounded-2xl p-5">
-          <h3 class="font-bold text-gold-400 text-sm mb-2">الواجهة الأمامية</h3>
-          <p class="text-sm text-slate-300 leading-relaxed">React وTypeScript وVite وTailwind CSS مع حركات سلسة، روابط عميقة، وتخزين مفاتيح التشفير محلياً في IndexedDB.</p>
-        </div>
+  </main>
 
-        <div class="hud-card rounded-2xl p-5">
-          <h3 class="font-bold text-gold-400 text-sm mb-2">الخادم والزمن الحقيقي</h3>
-          <p class="text-sm text-slate-300 leading-relaxed">خادم Node.js وExpress مع WebSockets للتحديثات الفورية، الحضور، الكتابة، إشارات المكالمات، الغرف الصوتية، والبث المباشر.</p>
-        </div>
-
-        <div class="hud-card rounded-2xl p-5">
-          <h3 class="font-bold text-gold-400 text-sm mb-2">التشفير الطرفي (E2EE)</h3>
-          <p class="text-sm text-slate-300 leading-relaxed">تشفير الرسائل والمرفقات داخل المتصفح عبر Web Crypto API (ECDH وAES-GCM) مع حماية الجلسات بكلمات مرور مشفرة وحماية من CSRF.</p>
-        </div>
-
-        <div class="hud-card rounded-2xl p-5">
-          <h3 class="font-bold text-gold-400 text-sm mb-2">البيانات والذكاء الاصطناعي</h3>
-          <p class="text-sm text-slate-300 leading-relaxed">قاعدة بيانات منظمة متعددة الجداول للرسائل والشبكة الاجتماعية والمجالس والحوكمة، مع تكامل نماذج Gemini للإشراف والمساعدة والترجمة والتلخيص.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- التذييل -->
-  <footer class="py-10 bg-royal-950 border-t border-gold-500/20 text-center">
-    <div class="max-w-7xl mx-auto px-4 flex flex-col items-center gap-3">
-      <img src="logo.jpg" alt="مُلوك سَبَأ" class="w-12 h-12 rounded-xl border border-gold-500/40 object-cover" />
-      <p class="font-royal text-xl gold-text font-bold">مُلوك سَبَأ</p>
+  <footer class="py-8 bg-royal-950 border-t border-gold-500/20 text-center">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col items-center gap-2">
+      <img src="logo.jpg" alt="مُلوك سَبَأ" class="w-10 h-10 rounded-xl border border-gold-500/40 object-cover" />
+      <p class="font-royal text-lg gold-text font-bold">مُلوك سَبَأ</p>
       <p class="text-xs text-slate-400">المؤسس: أ. العز عبدالسلام السبئي • جميع الحقوق محفوظة © 2026</p>
     </div>
   </footer>
 
-  <!-- نافذة تفاصيل الشارة -->
-  <div id="badge-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4" onclick="closeModal(event)">
-    <div class="bg-royal-900 border border-gold-500/40 rounded-3xl max-w-lg w-full p-6 sm:p-8 relative shadow-2xl" onclick="event.stopPropagation()">
-      <button onclick="hideModal()" class="absolute top-5 left-5 w-9 h-9 rounded-full bg-royal-800 text-slate-300 hover:text-white flex items-center justify-center font-bold">✕</button>
-      <div class="text-center">
-        <div class="w-28 h-28 mx-auto mb-4 rounded-2xl bg-royal-950 border border-gold-500/25 flex items-center justify-center p-3">
-          <img id="modal-img" src="" alt="" class="w-22 h-22 object-contain" />
-        </div>
-        <span id="modal-tag" class="inline-block px-3 py-1 rounded-full text-xs font-bold mb-2"></span>
-        <h3 id="modal-title" class="text-2xl font-extrabold text-white mb-2"></h3>
-        <p id="modal-desc" class="text-slate-300 text-sm leading-relaxed mb-5"></p>
-        <div class="bg-royal-950 rounded-2xl p-4 text-right border border-gold-500/15">
-          <h4 class="text-xs font-bold text-gold-400 mb-2">الدور والخواص المرتبطة بالشارة:</h4>
-          <ul id="modal-points" class="space-y-1.5 text-xs text-slate-300 list-disc list-inside"></ul>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    const badges = [
-      {
-        id: 'gold',
-        title: 'الشارة الذهبية',
-        role: 'للمؤسس',
-        category: 'leadership',
-        image: 'badge-gold.png',
-        badgeStyle: 'bg-amber-500/15 text-amber-300 border-amber-400/50',
-        description: 'شارة المؤسس أ. العز عبدالسلام السبئي، وتمثل القيادة التأسيسية للمنصة ومرجعيتها العليا.',
-        points: [
-          'مخصصة لمؤسس تطبيق مُلوك سَبَأ.',
-          'تمثل القيادة والرؤية العامة للمنصة.',
-          'يتولى المؤسس من خلالها انتخاب أعضاء مجلس الإدارة ومجلس الإشراف من المستخدمين.'
-        ]
-      },
-      {
-        id: 'red',
-        title: 'الشارة الحمراء',
-        role: 'مجلس الإدارة',
-        category: 'leadership',
-        image: 'badge-red.png',
-        badgeStyle: 'bg-red-500/15 text-red-300 border-red-500/50',
-        description: 'شارة أعضاء مجلس الإدارة الذين يتم انتخابهم من بين المستخدمين من قِبل المؤسس.',
-        points: [
-          'تُمنح لأعضاء مجلس الإدارة المنتخبين من المستخدمين بقرار المؤسس.',
-          'تشارك في التنظيم الإداري وتطوير شؤون المنصة.',
-          'تعزز وضوح المسؤولية والقيادة التنفيذية داخل المجتمع.'
-        ]
-      },
-      {
-        id: 'green',
-        title: 'الشارة الخضراء',
-        role: 'مجلس الإشراف والمشرفين',
-        category: 'leadership',
-        image: 'badge-green.png',
-        badgeStyle: 'bg-emerald-500/15 text-emerald-300 border-emerald-500/50',
-        description: 'شارة أعضاء مجلس الإشراف المنتخبين من المستخدمين من قِبل المؤسس والمشرفين على المنصة.',
-        points: [
-          'تُمنح لأعضاء مجلس الإشراف المنتخبين من المستخدمين بقرار المؤسس.',
-          'تُستخدم لتمييز المشرفين المسؤولين عن المتابعة والتنظيم.',
-          'تدعم انضباط المجالس الصوتية وجودة المحتوى والتفاعل.'
-        ]
-      },
-      {
-        id: 'blue',
-        title: 'الشارة الزرقاء',
-        role: 'تم التحقق من الحساب',
-        category: 'community',
-        image: 'badge-blue.png',
-        badgeStyle: 'bg-sky-500/15 text-sky-300 border-sky-500/50',
-        description: 'شارة الحسابات التي تم التحقق منها لتأكيد موثوقية الحساب وهوية صاحبه.',
-        points: [
-          'توضح أن الحساب موثّق ومعتمد رسمياً.',
-          'تزيد من موثوقية الحساب أمام الأعضاء في المنشورات والمحادثات.',
-          'تساعد في تمييز الحسابات الرسمية والموثوقة.'
-        ]
-      },
-      {
-        id: 'white',
-        title: 'الشارة البيضاء',
-        role: 'اللي اشترك (المشتركون)',
-        category: 'community',
-        image: 'badge-white.png',
-        badgeStyle: 'bg-slate-400/15 text-slate-200 border-slate-300/50',
-        description: 'شارة الأعضاء المشتركين في التطبيق تقديراً لاشتراكهم وتواجدهم الفاعل في المنصة.',
-        points: [
-          'تُمنح للأعضاء المشتركين في المنصة.',
-          'تمنح الحساب هوية بصرية مميزة ضمن المجتمع.',
-          'تعكس انتماء العضو ومشاركته في منصة مُلوك سَبَأ.'
-        ]
-      },
-      {
-        id: 'purple',
-        title: 'الشارة البنفسجية',
-        role: 'الذكاء الاصطناعي',
-        category: 'ai',
-        image: 'badge-purple.png',
-        badgeStyle: 'bg-purple-500/15 text-purple-300 border-purple-500/50',
-        description: 'شارة خاصة بأنظمة وحسابات الذكاء الاصطناعي المدمجة في التطبيق.',
-        points: [
-          'تميز حسابات وخدمات الذكاء الاصطناعي بوضوح.',
-          'ترتبط بالإشراف الذكي، المحادثة الذكية، التلخيص، الترجمة، والردود الذكية.',
-          'تمنح المستخدمين وضوحاً فورياً عند التفاعل مع الأنظمة الذكية.'
-        ]
-      }
-    ];
-
-    const grid = document.getElementById('badges-grid');
-
-    function renderBadges(filter = 'all') {
-      const list = filter === 'all' ? badges : badges.filter(b => b.category === filter);
-      grid.innerHTML = list.map(b => `
-        <div onclick="openModal('${b.id}')" class="hud-card cursor-pointer rounded-3xl p-6 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between mb-4">
-              <span class="px-3 py-1 rounded-full text-xs font-bold border ${b.badgeStyle}">${b.role}</span>
-              <span class="text-xs text-slate-400">التفاصيل ↖</span>
-            </div>
-            <div class="w-28 h-28 mx-auto my-3 rounded-2xl bg-royal-950 border border-white/5 flex items-center justify-center p-3">
-              <img src="${b.image}" alt="${b.title}" class="w-22 h-22 object-contain" />
-            </div>
-            <h3 class="text-xl font-extrabold text-white text-center mt-4 mb-2">${b.title}</h3>
-            <p class="text-sm text-slate-300 text-center leading-relaxed">${b.description}</p>
-          </div>
-          <div class="mt-6 pt-3 border-t border-white/10 text-center">
-            <span class="text-xs font-bold text-gold-400">عرض التفاصيل الكاملة</span>
-          </div>
-        </div>
-      `).join('');
-    }
-
-    function filterBadges(category) {
-      document.querySelectorAll('.filter-btn').forEach(btn => {
-        if (btn.dataset.filter === category) {
-          btn.className = 'filter-btn px-5 py-2 rounded-xl text-sm font-bold bg-gold-500 text-royal-950 transition';
-        } else {
-          btn.className = 'filter-btn px-5 py-2 rounded-xl text-sm font-bold bg-royal-800 text-slate-300 border border-gold-500/20 hover:border-gold-500/50 transition';
-        }
-      });
-      renderBadges(category);
-    }
-
-    function openModal(id) {
-      const b = badges.find(item => item.id === id);
-      if (!b) return;
-      document.getElementById('modal-img').src = b.image;
-      document.getElementById('modal-img').alt = b.title;
-      const tag = document.getElementById('modal-tag');
-      tag.textContent = b.role;
-      tag.className = `inline-block px-3 py-1 rounded-full text-xs font-bold mb-2 border ${b.badgeStyle}`;
-      document.getElementById('modal-title').textContent = b.title;
-      document.getElementById('modal-desc').textContent = b.description;
-      document.getElementById('modal-points').innerHTML = b.points.map(p => `<li>${p}</li>`).join('');
-      const modal = document.getElementById('badge-modal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-    }
-
-    function hideModal() {
-      const modal = document.getElementById('badge-modal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-    }
-
-    function closeModal(e) {
-      if (e.target.id === 'badge-modal') hideModal();
-    }
-
-    renderBadges();
-  </script>
 </body>
 </html>
